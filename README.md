@@ -2,7 +2,7 @@
 🚀 Python Backend API Project
 <p align="center"> <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python"> <img src="https://img.shields.io/badge/FastAPI-Framework-green?logo=fastapi"> <img src="https://img.shields.io/badge/Database-SQLite-orange"> <img src="https://img.shields.io/badge/Status-Learning%20Project-success"> <img src="https://img.shields.io/badge/License-MIT-yellow"> </p>
 📌 About the Project
-
+ 
 This project is a REST API built using FastAPI and Python.
 It demonstrates how to create a backend API with authentication, database integration, and CRUD operations.
 
